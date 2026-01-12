@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Svyatiliya App</title>
+    <style>
+        body {
+            background-color: #1c1c1e; /* Темный фон как в ТГ */
+            color: white;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        h1 { font-size: 24px; }
+    </style>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <h1>Привет, это Svyatiliya Bot!</h1>
+    <script>
+        // Сообщаем телеграму, что приложение готово
+        window.Telegram.WebApp.ready();
+        // Растягиваем на весь экран
+        window.Telegram.WebApp.expand();
+    </script>
+</body>
+</html>
